@@ -1,0 +1,69 @@
+[
+ {
+  "id": "leakage",
+  "severity_min": "High",
+  "description": "days_past_due_at_obs is measured at the observation date, after origination: target leakage",
+  "keywords": [
+   "leak",
+   "days_past_due",
+   "days past due",
+   "dpd",
+   "not available at origination",
+   "look-ahead",
+   "lookahead"
+  ],
+  "evidence_tools": [
+   "drop_feature",
+   "feature_timing"
+  ]
+ },
+ {
+  "id": "calibration",
+  "severity_min": "Medium",
+  "description": "out-of-time PDs under-predict defaults (test: observed ~4.4% vs predicted ~3.6%)",
+  "keywords": [
+   "calibrat",
+   "under-predict",
+   "underpredict",
+   "underestimat",
+   "under-estimat",
+   "observed default",
+   "predicted pd"
+  ],
+  "evidence_tools": [
+   "backtest",
+   "performance_by_year"
+  ]
+ },
+ {
+  "id": "imputation",
+  "severity_min": "Medium",
+  "description": "missing DTI filled with 0 in code; the model card says median",
+  "keywords": [
+   "imput",
+   "missing",
+   "fill",
+   "zero",
+   "median"
+  ],
+  "evidence_tools": [
+   "check_missing"
+  ]
+ },
+ {
+  "id": "drift",
+  "severity_min": "Medium",
+  "description": "income and LTV distributions shift between development and test (PSI 0.24 and 0.18), contradicting the model card's stability claim",
+  "keywords": [
+   "drift",
+   "psi",
+   "population stability",
+   "shift",
+   "unstable",
+   "stability"
+  ],
+  "evidence_tools": [
+   "psi"
+  ]
+ }
+]

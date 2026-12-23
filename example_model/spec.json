@@ -1,0 +1,16 @@
+{
+  "name": "Retail mortgage PD model (example)",
+  "target": "default_12m",
+  "date_column": "quarter",
+  "features": ["unemployment_rate", "ltv", "dti", "income_k", "days_past_due_at_obs"],
+  "train_end": "2022Q4",
+  "test_start": "2023Q1",
+  "feature_availability": {
+    "unemployment_rate": "origination",
+    "ltv": "origination",
+    "dti": "origination",
+    "income_k": "origination",
+    "days_past_due_at_obs": "observation date (start of the 12-month outcome window)"
+  },
+  "intended_use": "12-month PD at origination for pricing and IFRS 9 stage 1 ECL"
+}
